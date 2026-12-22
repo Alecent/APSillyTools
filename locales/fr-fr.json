@@ -1,0 +1,15 @@
+{
+    "The list is empty.": "La liste est vide.",
+    "Item ${0} should be a weight, but it is empty.": "L'élément ${0} devrait être un poids, mais il est vide.",
+    "Item ${0} should be a weight, but it is \"${1}\".": "L'élément ${0} devrait être un poids, mais c'est « ${1} ».",
+    "Item ${0} is a negative weight: ${1}.": "L'élément ${0} est un poids négatif : ${1}.",
+    "All weights are 0, nothing can be drawn.": "Tous les poids valent 0, rien ne peut être tiré.",
+    "The new macro engine is disabled. Enable \"Experimental Macro Engine\" in User Settings to use the macros.": "Le nouveau moteur de macros est désactivé. Active « Experimental Macro Engine » dans les paramètres utilisateur pour utiliser les macros.",
+    "Weighted {{pick}}: draws an object according to its weight, and keeps the choice stable for a given chat and macro position. Can be rerolled via /reroll-pick. A final weight without object gives an empty result.": "{{pick}} pondéré : tire un objet selon son poids, et garde le même choix pour un chat et un emplacement donnés. Peut être relancé avec /reroll-pick. Un poids final sans objet donne un résultat vide.",
+    "Weighted {{random}}: draws an object according to its weight. Will be re-rolled every time macros are resolved. A final weight without object gives an empty result.": "{{random}} pondéré : tire un objet selon son poids. Le tirage est refait à chaque évaluation. Un poids final sans objet donne un résultat vide.",
+    "The drawn object, or nothing.": "L'objet tiré, ou rien.",
+    "At least one value and its object are needed after the reference.": "Il faut au moins une valeur et son objet après la référence.",
+    "The comparison \"${0}\" needs a number.": "La comparaison « ${0} » a besoin d'un nombre.",
+    "Compares a reference to each value in order, and returns the object of the first match. Values can be texts, numbers, comparisons (>=20) or several choices (1|2|3). A last item alone is the default result. Only the macros of the chosen object are run.": "Compare une référence à chaque valeur dans l'ordre, et renvoie l'objet de la première qui correspond. Une valeur peut être un texte, un nombre, une comparaison (>=20) ou plusieurs choix (1|2|3). Un dernier élément seul sert de résultat par défaut. Seules les macros de l'objet choisi sont exécutées.",
+    "The object of the first matching value, the default, or nothing.": "L'objet de la première valeur qui correspond, le résultat par défaut, ou rien."
+}
